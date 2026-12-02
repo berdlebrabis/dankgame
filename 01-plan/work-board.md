@@ -4,7 +4,7 @@ Draft ownership assumes a solo project. The project lead can replace any owner w
 
 | Job | Owner | Responsibility |
 |---|---|---|
-| Design | You | Define heroes, waves, and boss behavior. |
+| Design | You | Define Volt's dash, waves, and boss behavior. |
 | Code | You | Implement controls, combat, and the run loop in a future stage. |
 | Art | You | Make sprites, arena tiles, and readable effects. |
 | Sound | You | Create shot, ability, warning, and clear sounds. |
@@ -17,19 +17,20 @@ Draft ownership assumes a solo project. The project lead can replace any owner w
 
 - [ ] **Design** Compare auto-fire and mouse aim in a short play test.
 - [ ] **Design** Sketch the three waves and boss sweep on paper.
-- [ ] **Project management** Pick the review fix and record the change.
+- [x] **Project management** Pick the Volt-first scope and record the change.
+- [ ] **Design** Sketch Volt's start screen and the transition into wave 1.
 
 ### Make it
 
-- [ ] **Code** Build movement, shots, and both hero abilities.
+- [ ] **Code** Build movement, shots, and Volt's dash.
 - [ ] **Code** Add the waves, final boss, and win/loss flow.
-- [ ] **Art** Draw the arena, hero sprites, enemies, and boss warning.
-- [ ] **Sound** Add distinct sounds for shots, the dash, the decoy, and the boss warning.
+- [ ] **Art** Draw the arena, Volt's sprites, enemies, and boss warning.
+- [ ] **Sound** Add distinct sounds for shots, the dash, and the boss warning.
 
 ### Test it
 
 - [ ] **Testing** Ask a new player to explain how to win after one attempt.
-- [ ] **Testing** Verify that both heroes can beat the boss and restart after a loss.
+- [ ] **Testing** Complete a full run with Volt and verify that a loss lets the player retry.
 - [ ] **Testing** Check that the boss warning stays visible during a crowded fight.
 
 ### Release it
