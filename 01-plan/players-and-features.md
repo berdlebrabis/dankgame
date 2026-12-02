@@ -21,8 +21,8 @@ Megabonk came from the pitch. Brotato and Vampire Survivors are draft comparison
 
 1. Responsive movement and continuous shooting.
 2. Two original heroes with one ability each. Volt dashes. Echo drops a decoy.
-3. One fixed arena with three waves and two enemy types.
-4. One final boss with a clearly marked sweep.
+3. One fixed city-block arena with three waves and two zombie types.
+4. One final zombie boss with a clearly marked sweep.
 5. Health, wave, and ability indicators plus a win or loss screen with run time and quick retry.
 
 ## Three features for later
