@@ -12,4 +12,5 @@ Choose one fix before finalizing the plan.
 
 - The game moved from a momentum platformer to a top-down wave shooter with a final boss.
 - The studio mark became a white pixel B with a violet ninja star behind it.
+- Visual revision. Replaced abstract hero and enemy icons with anime-inspired pixel sprites, zombie crowds, and a zombie boss on a neon city block.
 - Review fix pending the studio lead's choice. Record the before and after here and update only the affected parts.
