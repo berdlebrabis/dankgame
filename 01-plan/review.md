@@ -1,6 +1,6 @@
 # Plan review
 
-Choose one fix before finalizing the plan.
+Selected **A · Scope** for this revision.
 
 | Option | Weak spot | Proposed fix |
 |---|---|---|
@@ -13,4 +13,6 @@ Choose one fix before finalizing the plan.
 - The game moved from a momentum platformer to a top-down wave shooter with a final boss.
 - The studio mark became a white pixel B with a violet ninja star behind it.
 - Visual revision. Replaced abstract hero and enemy icons with anime-inspired pixel sprites, zombie crowds, and a zombie boss on a neon city block.
-- Review fix pending the studio lead's choice. Record the before and after here and update only the affected parts.
+- **Before.** The prototype opened with hero select and needed both Volt's dash and Echo's decoy.
+- **After.** The prototype opens on Volt's start screen. Finish and test one full run through the zombie boss with Volt first. Add Echo and the decoy in a later milestone.
+- Updated the game sheet, feature list, opening storyboard panel, and work board to match.
