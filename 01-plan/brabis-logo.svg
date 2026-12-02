@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+<title id="title">BRABIS PRODUCTIONS studio mark</title>
+<desc>A white pixel-art B in front of a violet ninja star flying diagonally upward.</desc>
+<path fill="#7855cf" d="M4 54h8v2H4zm8-7h8v2h-8zm0 12h5v2h-5z"/>
+<path fill="#a788ff" d="M19 55h9v2h-9z"/>
+<path fill="#8e64ee" stroke="#21153b" stroke-width="2" stroke-linejoin="round" d="M55 5l-8 24 12 17-23-4-20 14 6-24L9 15l23 5z"/>
+<path fill="#c6aaff" d="M55 5L38 29l-6-9zm4 41l-21-9-2 5zM16 56l12-21-6-3z"/>
+<path fill="#5434a1" d="M9 15l23 5 1 10zm46-10l-8 24-9 1zm-19 37L16 56l11-17z"/>
+<path fill="#faf6ff" fill-rule="evenodd" stroke="#21153b" stroke-width="2.5" stroke-linejoin="round" d="M19 14h20v3h4v4h3v8h-4v3h5v4h3v9h-4v4h-4v3H19zm9 9v6h9v-6zm0 14v6h12v-6z"/>
+</svg>
