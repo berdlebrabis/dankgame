@@ -12,22 +12,22 @@
 | Game | Shared idea | Our design choice |
 |---|---|---|
 | [Megabonk](https://store.steampowered.com/app/3405340/Megabonk/) | Fight hordes and bosses. | Use a fixed top-down arena so players can practice the same routes. |
-| [Brotato](https://store.steampowered.com/app/1942280/Brotato/) | Survive waves in a top-down arena. | Build each hero around one active escape ability and give the run a boss finish. |
-| [Vampire Survivors](https://poncle.games/vampire-survivors) | Survive escalating crowds. | Put the emphasis on timing each hero's active ability and clearing the final boss. |
+| [Brotato](https://store.steampowered.com/app/1942280/Brotato/) | Survive waves in a top-down arena. | Build the first run around Volt's active dash and give the run a boss finish. |
+| [Vampire Survivors](https://poncle.games/vampire-survivors) | Survive escalating crowds. | Put the emphasis on timing Volt's dash and clearing the final boss. |
 
 Megabonk came from the pitch. Brotato and Vampire Survivors are draft comparisons to swap if you know other games better.
 
 ## Five must-haves
 
 1. Responsive movement and continuous shooting.
-2. Two original heroes with one ability each. Volt dashes. Echo drops a decoy.
+2. One playable hero, Volt, with a dash to slip through gaps.
 3. One fixed city-block arena with three waves and two zombie types.
 4. One final zombie boss with a clearly marked sweep.
 5. Health, wave, and ability indicators plus a win or loss screen with run time and quick retry.
 
 ## Three features for later
 
-- More playable heroes.
+- Echo as the second playable hero. Add the decoy ability after Volt can clear a full run.
 - A second arena.
 - A small set of between-wave upgrades.
 
